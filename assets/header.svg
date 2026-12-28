@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1080" height="248" viewBox="0 0 1080 248" role="img" aria-labelledby="title">
+  <title id="title">Song Sang Hyuk · Java Backend Developer</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="0">
+      <stop stop-color="#17191c"/>
+      <stop offset="1" stop-color="#20242a"/>
+    </linearGradient>
+    <linearGradient id="copper" x1="0" y1="0" x2=".85" y2="1">
+      <stop stop-color="#ffc290"/>
+      <stop offset=".5" stop-color="#ff9b60"/>
+      <stop offset="1" stop-color="#ff743c"/>
+    </linearGradient>
+    <linearGradient id="fade">
+      <stop stop-color="white" stop-opacity="0"/>
+      <stop offset=".42" stop-color="white"/>
+    </linearGradient>
+    <pattern id="grid" width="72" height="36" patternUnits="userSpaceOnUse">
+      <path d="M0 18 36 0 72 18 36 36Z" stroke="#929ca7" stroke-opacity=".19" fill="none"/>
+    </pattern>
+    <mask id="edge">
+      <rect x="568" width="512" height="248" fill="url(#fade)"/>
+    </mask>
+    <path id="top" d="M-115 -4 -9 -57 Q0 -61 9 -57 L115 -4 Q123 0 115 4 L9 57 Q0 61 -9 57 L-115 4 Q-123 0 -115 -4Z"/>
+    <path id="front" d="M-119 0V14Q-119 16 -115 18L-9 71Q0 75 9 71L115 18Q119 16 119 14V0Z"/>
+    <g id="server" stroke-linejoin="round">
+      <use xlink:href="#front" fill="#16191e" stroke="#8e969e" stroke-width="1.5"/>
+      <path d="M0 59V73M22 55 76 28" stroke="#777f89" stroke-width="2"/>
+      <path d="M-99 17l7 3.5m6 3 7 3.5m6 3 7 3.5" stroke="#ff9a61" stroke-width="3"/>
+      <use xlink:href="#top" fill="#30363d" stroke="#afb6bd" stroke-width="1.5"/>
+      <use xlink:href="#top" transform="scale(.83)" fill="none" stroke="#616a73"/>
+    </g>
+    <g id="pad">
+      <circle r="4" fill="#20242a" stroke="#ffa36b" stroke-width="2"/>
+    </g>
+  </defs>
+
+  <rect width="1080" height="248" rx="14" fill="url(#bg)"/>
+  <rect x="568" width="512" height="248" rx="14" fill="url(#grid)" mask="url(#edge)"/>
+  <g fill="none" stroke="#f2915f" stroke-width="1.6">
+    <path d="M655 156 713 127 749 145 821 109M681 205 717 187 753 205 798 182.5"/>
+    <path d="M913 89 965 63 1001 81 1046 58.5M921 157 965 135 1019 162"/>
+    <path d="M939 171 993 198 1047 171" opacity=".7"/>
+  </g>
+  <use xlink:href="#pad" x="655" y="156"/>
+  <use xlink:href="#pad" x="681" y="205"/>
+  <use xlink:href="#pad" x="1046" y="58.5"/>
+  <use xlink:href="#pad" x="1019" y="162"/>
+  <use xlink:href="#pad" x="1047" y="171"/>
+
+  <g transform="translate(864 81)">
+    <use xlink:href="#server" y="78"/>
+    <use xlink:href="#server" y="39"/>
+    <use xlink:href="#front" fill="#ac4422" stroke="#ff9a61" stroke-width="1.5"/>
+    <path d="M0 59V73L9 71 115 18Q119 16 119 14V0Z" fill="#e9662d"/>
+    <path d="M-99 17l7 3.5m6 3 7 3.5m6 3 7 3.5" stroke="#ffe5c9" stroke-width="3"/>
+    <use xlink:href="#top" fill="url(#copper)" stroke="#ffbd91" stroke-width="1.5"/>
+    <use xlink:href="#top" transform="scale(.83)" fill="none" stroke="#a8401b" stroke-opacity=".55"/>
+    <g transform="matrix(1 .5 -1 .5 0 0)" fill="none" stroke="#241e1d" stroke-width="8">
+      <path d="M-30 -17 -11 0 -30 17M-1 17H32"/>
+    </g>
+  </g>
+  <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+    <text x="49" y="163" font-size="76" font-weight="700" letter-spacing="-3.6" fill="#f5f5f3">Song Sang Hyuk<tspan fill="#ff975f">.</tspan></text>
+    <path d="M54 73H83" stroke="#ff975f" stroke-width="4"/>
+    <text x="98" y="80" fill="#e1e3e6" font-size="21" font-weight="600" letter-spacing="2.4">JAVA BACKEND DEVELOPER</text>
+  </g>
+</svg>
